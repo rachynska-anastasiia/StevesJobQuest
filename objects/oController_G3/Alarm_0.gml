@@ -1,9 +1,9 @@
-if (barrier_spawned < barrier_to_spawn)
+if (barrier_spawned < barrier_to_spawn && !game_over)
 {
 	var object_to_show = choose(oBin_G3, oPrinter_G3, oWorker_G3);
 	
 	//треба ще підібрати позиції для різних об'єктів
-	var x_spawn_pos = 150;
+	var x_spawn_pos = 170;
 	var y_spawn_pos = 90;
 	
 	if(object_to_show == oBin_G3)
@@ -17,8 +17,19 @@ if (barrier_spawned < barrier_to_spawn)
 	}
 	
 	var new_barrieir = instance_create_layer(x_spawn_pos, y_spawn_pos, "Instances", object_to_show);
+	object_to_show.o_speed+=0.4;
 	
 	barrier_spawned += 1;
 	
 	alarm[0]=barrier_interval;
+}
+else if (game_over)
+{
+	alarm[1]=60;
+}
+else if (!game_over)
+{
+	oWinText.visible = true;
+	alarm[2]=60;
+	audio_play_sound(snWin, 2, false);
 }

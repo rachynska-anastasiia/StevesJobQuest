@@ -6,8 +6,8 @@
   "name":"oStaticPlayer",
   "overriddenProperties":[],
   "parent":{
-    "name":"DialogTexts",
-    "path":"folders/Objects/DialogTexts.yy",
+    "name":"MainWindow",
+    "path":"folders/Objects/MainWindow.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sPlayerStatic",
-    "path":"sprites/sPlayerStatic/sPlayerStatic.yy",
+    "name":"sPlayerDown",
+    "path":"sprites/sPlayerDown/sPlayerDown.yy",
   },
   "spriteMaskId":null,
   "visible":true,

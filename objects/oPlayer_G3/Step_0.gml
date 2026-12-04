@@ -1,22 +1,20 @@
-var right_key = keyboard_check(vk_right);
-var left_key = keyboard_check(vk_left);
-var up_key = keyboard_check(vk_up);
-var down_key = keyboard_check(vk_down);
-
-
-// --- Вектор руху ---
-x_spd = (right_key - left_key) * move_spd;
-y_spd = (down_key - up_key) * move_spd;
-
-
-// --- Переміщення ---
-if x_spd != 0 and y_spd != 0
+if (keyboard_check_pressed(vk_space) && !rising && !falling)
 {
-	x += x_spd / sqrt(2);
-	y += y_spd / sqrt(2);
+	rising = true;	
+	//show_debug_message("rising ", rising);
+	//show_debug_message("falling ",falling);
 }
-else
+
+if(rising)
 {
-	x += x_spd;
-	y += y_spd;
+	y-=player_speed;
+	player_speed-=0.08;
+	//show_debug_message("action 1 ", y);
+}
+
+if (falling)
+{
+	y+=player_speed;
+	player_speed+=0.08;
+	//show_debug_message("action 2 ", y);
 }
