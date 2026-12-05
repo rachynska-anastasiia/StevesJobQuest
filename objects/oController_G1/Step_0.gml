@@ -1,25 +1,7 @@
 var signs_to_show = min(missed, 3);
 while (failed_signs_shown < signs_to_show)
 {
-	var sign_y = failed_signs_shown * 18;
-	var failed_sign;
-
-	if (failed_signs_shown == 0)
-	{
-		failed_sign = instance_find(oFailedSign_G1, 0);
-		if (failed_sign == noone)
-		{
-			failed_sign = instance_create_layer(144, sign_y, "Instances", oFailedSign_G1);
-		}
-	}
-	else
-	{
-		failed_sign = instance_create_layer(144, sign_y, "Instances", oFailedSign_G1);
-	}
-
-	failed_sign.x = 144;
-	failed_sign.y = sign_y;
-	failed_sign.visible = true;
+	instance_create_layer(144, failed_signs_shown * 18, "Instances", oFailedSign_G1);
 	failed_signs_shown += 1;
 }
 

@@ -32,5 +32,5 @@
     "path":"sprites/Sprite25/Sprite25.yy",
   },
   "spriteMaskId":null,
-  "visible":false,
+  "visible":true,
 }

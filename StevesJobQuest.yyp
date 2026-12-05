@@ -151,10 +151,10 @@
     {"roomId":{"name":"rAfterFirstGame","path":"rooms/rAfterFirstGame/rAfterFirstGame.yy",},},
     {"roomId":{"name":"rFirstGame","path":"rooms/rFirstGame/rFirstGame.yy",},},
     {"roomId":{"name":"rAfterSecondGame","path":"rooms/rAfterSecondGame/rAfterSecondGame.yy",},},
-    {"roomId":{"name":"rEnd","path":"rooms/rEnd/rEnd.yy",},},
-    {"roomId":{"name":"rAbout","path":"rooms/rAbout/rAbout.yy",},},
     {"roomId":{"name":"rThirdGame","path":"rooms/rThirdGame/rThirdGame.yy",},},
     {"roomId":{"name":"rAfterThirdGame","path":"rooms/rAfterThirdGame/rAfterThirdGame.yy",},},
+    {"roomId":{"name":"rEnd","path":"rooms/rEnd/rEnd.yy",},},
+    {"roomId":{"name":"rAbout","path":"rooms/rAbout/rAbout.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
