@@ -1,1 +1,1 @@
-room_goto(rAfterSecondGame_1);
+room_goto(rAfterThirdGame);

@@ -1,8 +1,9 @@
 missed = 0;
+failed_signs_shown = 0;
 
 oPaper_G1.visible = true;
 oFiredText.visible = false;
-game_over=false;
+game_over = false;
 
 global.controller = id;
 

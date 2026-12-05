@@ -8,8 +8,8 @@
   "name":"oBackButton",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"AboutWindow",
+    "path":"folders/Objects/AboutWindow.yy",
   },
   "parentObjectId":null,
   "persistent":false,

@@ -1,4 +1,4 @@
-if (paper_spawned < papers_to_spawn)
+if (paper_spawned < papers_to_spawn && !game_over)
 {
 	randomize();
 	

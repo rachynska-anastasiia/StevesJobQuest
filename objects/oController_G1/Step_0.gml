@@ -1,32 +1,45 @@
-//показ знаків-фейлів
-if (missed==1)oFailedSign_G1.visible=true;
+var signs_to_show = min(missed, 3);
+while (failed_signs_shown < signs_to_show)
+{
+	var sign_y = failed_signs_shown * 18;
+	var failed_sign;
 
-if (missed==2)
-{
-	instance_create_layer(144, 18, "Instances", oFailedSign_G1);
-	oFailedSign_G1.visible=true;
+	if (failed_signs_shown == 0)
+	{
+		failed_sign = instance_find(oFailedSign_G1, 0);
+		if (failed_sign == noone)
+		{
+			failed_sign = instance_create_layer(144, sign_y, "Instances", oFailedSign_G1);
+		}
+	}
+	else
+	{
+		failed_sign = instance_create_layer(144, sign_y, "Instances", oFailedSign_G1);
+	}
+
+	failed_sign.x = 144;
+	failed_sign.y = sign_y;
+	failed_sign.visible = true;
+	failed_signs_shown += 1;
 }
-	
-if (missed==3)
+
+if (missed >= 3 && !game_over)
 {
-	if(!game_over)audio_play_sound(snLoose, 3, false);
-	instance_create_layer(144,36, "Instances", oFailedSign_G1);
-	oFailedSign_G1.visible=true;
-	
-	var sleep_seconds = 1;
-	game_over=true;
-	
-	//приховуємо листочок, що падає
-	if(instance_exists(oPaper_G1))oPaper_G1.visible = false;
-	
-	//відтягуємо спавн нового листочка
-	alarm[0]=room_speed*(sleep_seconds+1);
-	
-	//показуємо текст програшу
-	oFiredText.visible = true;
-	
-	//запускаємо таймер до перезапуску гри
-	alarm[2]=room_speed*sleep_seconds;
+	audio_play_sound(snLoose, 3, false);
+	game_over = true;
+	alarm[0] = -1;
+
+	with (oPaper_G1)
+	{
+		instance_destroy();
+	}
+
+	with (oFiredText)
+	{
+		visible = true;
+	}
+
+	alarm[2] = room_speed;
 }
 
 //коли всі листочки заспавнилися та впали

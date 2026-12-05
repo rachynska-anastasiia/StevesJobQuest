@@ -6,8 +6,8 @@
   "name":"oWall",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"ThirdGame",
+    "path":"folders/Objects/ThirdGame.yy",
   },
   "parentObjectId":null,
   "persistent":false,
